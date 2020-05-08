@@ -26,4 +26,4 @@ The design of SKS is deliberately simple. The server consists of two single-thre
 || [[KeydumpSources]] || Places to get keyserver dumps for initialising your server. ||
 || [[DumpingKeys]] || How to dump keys ||
 || [[Documentation]] || Pointer to useful documentation ||
-|| [[http://wikicreole.org/wiki/Creole1.0/|WikiSyntax]] || Creole Syntax for Wiki Editors ||
+|| [[WikiSyntax|http://wikicreole.org/wiki/Creole1.0/]] || Creole Syntax for Wiki Editors ||
