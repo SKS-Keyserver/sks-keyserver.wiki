@@ -1,0 +1,17 @@
+== Pointer to useful documentation ==
+
+= SKS documentation =
+
+The official documentation for SKS is:
+
+  * The [[man page|http://manpages.debian.org/man8/sks]]
+  * The [[README|https://github.com/SKS-Keyserver/sks-keyserver/blob/master/README.md]] from the source distribution.
+
+Within this Wiki, you might start at the [[Peering]] page, for advice on setup and social issues.
+
+There are also some external sources of documentation:
+
+  * Keysigning.org has a [[great summary|http://www.keysigning.org/sks/]] about how to set up SKS.
+  * A [[blog post|http://www.rainydayz.org/node/8]] describing how to set up SKS on ubuntu.
+
+Hopefully, this wiki will itself turn into a useful source of information about SKS.
