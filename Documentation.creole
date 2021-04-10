@@ -12,6 +12,7 @@ Within this Wiki, you might start at the [[Peering]] page, for advice on setup a
 There are also some external sources of documentation:
 
   * Keysigning.org had a [[great summary|https://web.archive.org/web/20140803190834/http://www.keysigning.org/sks/]] about how to set up SKS.
-  * A [[blog post|http://www.rainydayz.org/node/8]] describing how to set up SKS on ubuntu.
+  * A [[blog post|http://web.archive.org/web/20160215171208/http://www.rainydayz.org/node/8]] describing how to set up SKS on ubuntu.
+  * Another [[guide|https://gist.github.com/mattrude/84aa65d1bb2bbf9bd81370ec6cdbf91a]]
 
 Hopefully, this wiki will itself turn into a useful source of information about SKS.
